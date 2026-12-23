@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "simpleplanes2-mcp"
+dynamic = ["version"]
+description = "Unofficial MCP server for SimplePlanes 2: let AI assistants read, edit and build aircraft."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = ["mcp>=1.9,<2"]
+keywords = ["mcp", "simpleplanes", "simpleplanes2", "bepinex", "ai"]
+
+[project.scripts]
+simpleplanes2-mcp = "simpleplanes2_mcp.cli:main"
+
+[tool.hatch.version]
+path = "src/simpleplanes2_mcp/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/simpleplanes2_mcp"]

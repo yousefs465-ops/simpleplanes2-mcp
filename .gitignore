@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+uv.lock
+.DS_Store
+bin/
+obj/
+backups/
